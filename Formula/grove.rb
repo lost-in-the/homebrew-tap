@@ -1,8 +1,8 @@
 class Grove < Formula
   desc "Zero-friction worktree management for developers"
   homepage "https://github.com/lost-in-the/grove"
-  url "https://github.com/lost-in-the/grove/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "88aa3b5f6a8444db5dc2437aa301dec3ccb24461481a1af723a741273808ca5f"
+  url "https://github.com/lost-in-the/grove/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "42ff30d4c7d5ed97e1a1cc2fe260bc8239d9175f569cad9aad37ff0712ac98ec"
   license "Apache-2.0"
 
   depends_on "go" => :build
